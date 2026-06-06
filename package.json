@@ -1,0 +1,9 @@
+{
+  "name": "vulnadvisor-test",
+  "version": "1.0.0",
+  "dependencies": {
+    "cross-spawn": "7.0.3",
+    "semver": "7.3.7",
+    "tough-cookie": "4.0.0"
+  }
+}
